@@ -303,10 +303,13 @@ known-first-party = ["solidworks_mcp"]
 # Security floors for transitive dependencies; not an override of upstream constraints.
 constraint-dependencies = [
     "authlib>=1.9.5",
-    "dnspython>=2.9.0",
+    "dnspython>=2.9.2",
     "filelock>=4.2.1",
     "joserfc>=1.7.6",
+    "opentelemetry-api>=1.45.2",
+    "soupsieve>=4.0",
     "virtualenv>=21.14.13",
     "setuptools>=84.1.0",
     "torch>=2.13.0",
+    "wcmatch>=11.2",
 ]
